@@ -1,0 +1,242 @@
+01:42:38.559:  LibVersion: 20250917
+01:42:38.559:  Start flash
+01:42:38.559:  Checking PC DiskSpace
+01:42:38.559:  Detecting Connection
+01:42:38.571:  Found a device with mode: Recovery 
+01:42:38.571:  Detecting ProductType
+01:42:38.571:  matching device type through original information
+01:42:38.588:  Checking iDevice firmware C:/Users/polau/Downloads/iPhone_4.0_64bit_12.5.7_16H81_Restore (1).ipsw
+01:42:38.600:  Extract BuildManifest.plist
+01:42:38.600:  Extracting Restore.plist from IPSW
+01:42:38.600:  Firmware version: 12.5.7
+01:42:38.600:  Product Build: 16H81 Major: 16
+01:42:38.600:  Is Image4 supported: TRUE
+01:42:38.603:  Reading NONCE
+01:42:38.603:  Requesting SHSH
+01:42:39.812:  Enter Recovery Mode
+01:42:45.226:  Sending AppleLogo
+01:42:45.277:  Sending Ramdisk
+01:42:51.775:  Sending DeviceTree
+01:42:51.793:  Sending RestoreSep
+01:42:51.874:  Sending KernelCache
+01:42:58.835:  Restoring
+01:43:01.058:  Checkpoint completed id: 0x655 (unknown) result=0
+01:43:01.062:  Checkpoint started   id: 0x604 (unknown)
+01:43:01.067:  Checkpoint completed id: 0x604 (unknown) result=0
+01:43:01.071:  Checkpoint started   id: 0x608 (unknown)
+01:43:01.076:  Checkpoint completed id: 0x608 (unknown) result=0
+01:43:01.080:  Checkpoint started   id: 0x60B (unknown)
+01:43:01.083:  Sending RootTicket
+01:43:01.092:  Checkpoint completed id: 0x60B (unknown) result=0
+01:43:01.096:  Checkpoint started   id: 0x60D (unknown)
+01:43:01.098:  Waiting for NAND
+01:43:01.105:  Checkpoint completed id: 0x60D (unknown) result=0
+01:43:01.109:  Checkpoint started   id: 0x60E (unknown)
+01:43:01.114:  Checkpoint completed id: 0x60E (unknown) result=0
+01:43:01.117:  Checkpoint started   id: 0x60F (unknown)
+01:43:01.144:  Checkpoint completed id: 0x60F (unknown) result=0
+01:43:01.148:  Checkpoint started   id: 0x65C (unknown)
+01:43:01.173:  Checkpoint completed id: 0x65C (unknown) result=0
+01:43:01.177:  Checkpoint started   id: 0x610 (unknown)
+01:43:01.186:  Checkpoint completed id: 0x610 (unknown) result=0
+01:43:01.190:  Checkpoint started   id: 0x613 (unknown)
+01:43:01.200:  Checkpoint completed id: 0x613 (unknown) result=0
+01:43:01.204:  Checkpoint started   id: 0x67E (unknown)
+01:43:01.208:  Checkpoint completed id: 0x67E (unknown) result=0
+01:43:01.212:  Checkpoint started   id: 0x609 (unknown)
+01:43:01.215:  Sending NORData
+01:43:03.816:  Checkpoint completed id: 0x609 (unknown) result=0
+01:43:03.823:  Checkpoint started   id: 0x665 (unknown)
+01:43:03.825:  Checking Filesystem
+01:43:34.326:  Checkpoint completed id: 0x665 (unknown) result=0
+01:43:34.326:  Checkpoint started   id: 0x614 (unknown)
+01:43:34.326:  Checking Filesystem
+01:43:34.326:  Checkpoint completed id: 0x614 (unknown) result=0
+01:43:34.326:  Checkpoint started   id: 0x654 (unknown)
+01:43:34.326:  Checkpoint completed id: 0x654 (unknown) result=0
+01:43:34.326:  Checkpoint started   id: 0x615 (unknown)
+01:43:34.326:  Checkpoint completed id: 0x615 (unknown) result=0
+01:43:34.326:  Checkpoint started   id: 0x616 (unknown)
+01:43:34.326:  Checkpoint completed id: 0x616 (unknown) result=0
+01:43:34.326:  Checkpoint started   id: 0x617 (unknown)
+01:43:34.326:  Checkpoint completed id: 0x617 (unknown) result=0
+01:43:34.326:  Checkpoint started   id: 0x618 (unknown)
+01:43:34.326:  Checkpoint completed id: 0x618 (unknown) result=0
+01:43:34.326:  Checkpoint started   id: 0x619 (unknown)
+01:43:34.326:  Checkpoint completed id: 0x619 (unknown) result=0
+01:43:34.326:  Checkpoint started   id: 0x61A (unknown)
+01:43:40.750:  Checkpoint completed id: 0x61A (unknown) result=0
+01:43:40.758:  Checkpoint started   id: 0x61B (unknown)
+01:43:40.852:  Checkpoint completed id: 0x61B (unknown) result=0
+01:43:40.856:  Checkpoint started   id: 0x661 (unknown)
+01:43:40.861:  Checkpoint completed id: 0x661 (unknown) result=0
+01:43:40.864:  Checkpoint started   id: 0x61D (unknown)
+01:43:40.867:  Unmounting Filesystem
+01:43:40.888:  Unmounting Filesystem
+01:43:40.927:  Unmounting Filesystem
+01:43:40.933:  Checkpoint completed id: 0x61D (unknown) result=0
+01:43:40.937:  Checkpoint started   id: 0x64E (unknown)
+01:43:40.942:  Checkpoint completed id: 0x64E (unknown) result=0
+01:43:40.946:  Checkpoint started   id: 0x653 (unknown)
+01:43:41.172:  Checkpoint completed id: 0x653 (unknown) result=0
+01:43:41.177:  Checkpoint started   id: 0x61F (unknown)
+01:43:41.182:  Checkpoint completed id: 0x61F (unknown) result=0
+01:43:41.186:  Checkpoint started   id: 0x660 (unknown)
+01:43:45.717:  Checkpoint completed id: 0x660 (unknown) result=0
+01:43:45.721:  Checkpoint started   id: 0x622 (unknown)
+01:43:45.729:  Checkpoint completed id: 0x622 (unknown) result=0
+01:43:45.734:  Checkpoint started   id: 0x65D (unknown)
+01:43:47.569:  Checkpoint completed id: 0x65D (unknown) result=0
+01:43:47.575:  Checkpoint started   id: 0x658 (unknown)
+01:43:47.584:  Creating Filesystem
+01:43:48.099:  Checkpoint completed id: 0x658 (unknown) result=0
+01:43:48.108:  Checkpoint started   id: 0x659 (unknown)
+01:43:48.126:  Checkpoint completed id: 0x659 (unknown) result=0
+01:43:48.132:  Checkpoint started   id: 0x65F (unknown)
+01:43:48.617:  Checkpoint completed id: 0x65F (unknown) result=0
+01:43:48.625:  Checkpoint started   id: 0x662 (unknown)
+01:43:48.634:  Checkpoint completed id: 0x662 (unknown) result=0
+01:43:48.642:  Checkpoint started   id: 0x65A (unknown)
+01:43:48.651:  Checkpoint completed id: 0x65A (unknown) result=0
+01:43:48.657:  Checkpoint started   id: 0x65B (unknown)
+01:43:49.121:  Writing Filesystem
+01:46:36.267:  Checkpoint completed id: 0x65B (unknown) result=0
+01:46:36.271:  Checkpoint started   id: 0x626 (unknown)
+01:46:36.272:  Checking Filesystem
+01:46:49.484:  Checking Filesystem
+01:46:54.761:  Checking Filesystem
+01:46:54.764:  Mounting Filesystem
+01:46:54.802:  Mounting Filesystem
+01:46:55.247:  Checkpoint completed id: 0x626 (unknown) result=0
+01:46:55.260:  Checkpoint started   id: 0x627 (unknown)
+01:46:55.267:  Checkpoint completed id: 0x627 (unknown) result=0
+01:46:55.273:  Checkpoint started   id: 0x628 (unknown)
+01:46:55.279:  Checkpoint started   id: 0xE00 (unknown)
+01:46:55.285:  Sending KernelCache
+01:46:56.060:  Installing KernelCache
+01:46:56.212:  Checkpoint completed id: 0xE00 (unknown) result=0
+01:46:56.217:  Checkpoint started   id: 0xE01 (unknown)
+01:46:56.241:  Sending DeviceTree
+01:46:56.250:  Installing DeviceTree
+01:46:56.257:  Checkpoint completed id: 0xE01 (unknown) result=0
+01:46:56.262:  Checkpoint started   id: 0xE02 (unknown)
+01:46:56.273:  Checkpoint completed id: 0xE02 (unknown) result=0
+01:46:56.277:  Checkpoint started   id: 0xE03 (unknown)
+01:46:56.284:  Checkpoint completed id: 0xE03 (unknown) result=0
+01:46:56.288:  Checkpoint completed id: 0x628 (unknown) result=0
+01:46:56.292:  Checkpoint started   id: 0x652 (unknown)
+01:46:56.304:  Checkpoint completed id: 0x652 (unknown) result=0
+01:46:56.308:  Checkpoint started   id: 0x634 (unknown)
+01:46:56.312:  Checkpoint completed id: 0x634 (unknown) result=0
+01:46:56.316:  Checkpoint started   id: 0x635 (unknown)
+01:46:56.325:  Checkpoint started   id: 0x1300 (unknown)
+01:46:56.329:  Flashing Firmware
+01:46:58.759:  Checkpoint completed id: 0x1300 (unknown) result=0
+01:46:58.764:  Checkpoint started   id: 0x10000130A (unknown)
+01:46:58.767:  sending FudData
+01:46:58.770:  sending FudData_RestoreTrustCache
+01:46:58.774:  sending FudData_StaticTrustCache
+01:46:58.791:  Checkpoint completed id: 0x10000130A (unknown) result=0
+01:46:58.795:  Checkpoint started   id: 0x100001301 (unknown)
+01:46:58.797:  Updating GasGauge
+01:46:58.802:  Checkpoint completed id: 0x100001301 (unknown) result=0
+01:46:58.806:  Checkpoint started   id: 0x100001302 (unknown)
+01:46:58.808:  Updating GasGauge
+01:46:58.815:  Checkpoint completed id: 0x100001302 (unknown) result=0
+01:46:58.849:  Checkpoint started   id: 0x100001304 (unknown)
+01:46:58.850:  Updating Stockholm
+01:46:58.854:  Checkpoint completed id: 0x100001304 (unknown) result=0
+01:46:58.863:  Checkpoint started   id: 0x10000130C (unknown)
+01:46:58.868:  sending FudData
+01:46:58.879:  Checkpoint completed id: 0x10000130C (unknown) result=0
+01:46:58.883:  Checkpoint started   id: 0x8900000F00001306 (unknown)
+01:46:58.888:  Checkpoint completed id: 0x8900000F00001306 (unknown) result=0
+01:46:58.893:  Checkpoint started   id: 0x100001307 (unknown)
+01:46:58.898:  Checkpoint completed id: 0x100001307 (unknown) result=0
+01:46:58.902:  Checkpoint started   id: 0x100001308 (unknown)
+01:46:58.907:  Checkpoint completed id: 0x100001308 (unknown) result=0
+01:46:58.911:  Checkpoint started   id: 0x10000130E (unknown)
+01:46:58.919:  Checkpoint completed id: 0x10000130E (unknown) result=0
+01:46:58.923:  Checkpoint started   id: 0xFFFFFFFF0000130F (unknown)
+01:46:58.929:  Checkpoint completed id: 0xFFFFFFFF0000130F (unknown) result=0
+01:46:58.933:  Checkpoint started   id: 0x10000130B (unknown)
+01:46:58.941:  Checkpoint completed id: 0x10000130B (unknown) result=0
+01:46:58.945:  Checkpoint started   id: 0x100001303 (unknown)
+01:46:58.947:  Updating Baseband
+01:46:59.668:  Sending BasebandData
+01:47:01.203:  Updating Baseband
+01:47:01.414:  Updating Baseband
+01:47:01.622:  Updating Baseband
+01:47:02.007:  Updating Baseband
+01:47:02.111:  Sending BasebandData
+01:47:07.191:  Sending BasebandData
+01:47:08.793:  Updating Baseband
+01:47:09.001:  Updating Baseband
+01:47:09.441:  Updating Baseband
+01:47:09.467:  Sending BasebandData
+01:47:10.975:  Updating Baseband
+01:47:10.983:  Updating Baseband
+01:47:11.027:  Updating Baseband
+01:47:11.037:  Updating Baseband
+01:47:11.051:  Updating Baseband
+01:47:20.800:  Checkpoint completed id: 0x100001303 (unknown) result=0
+01:47:20.814:  Checkpoint started   id: 0x100001309 (unknown)
+01:47:20.825:  Checkpoint completed id: 0x100001309 (unknown) result=0
+01:47:20.834:  Checkpoint started   id: 0xFFFFFFFF0000130D (unknown)
+01:47:20.850:  Checkpoint completed id: 0xFFFFFFFF0000130D (unknown) result=0
+01:47:20.855:  Checkpoint completed id: 0x635 (unknown) result=0
+01:47:20.859:  Checkpoint started   id: 0x663 (unknown)
+01:47:20.864:  Checkpoint completed id: 0x663 (unknown) result=0
+01:47:20.869:  Checkpoint started   id: 0x63C (unknown)
+01:47:20.874:  Checkpoint completed id: 0x63C (unknown) result=0
+01:47:20.878:  Checkpoint started   id: 0x66F (unknown)
+01:47:20.912:  Checkpoint completed id: 0x66F (unknown) result=0
+01:47:20.916:  Checkpoint started   id: 0x64D (unknown)
+01:47:20.920:  Checkpoint started   id: 0xF00 (unknown)
+01:47:20.921:  Fixing up /var
+01:49:02.599:  Checkpoint completed id: 0xF00 (unknown) result=0
+01:49:02.603:  Checkpoint started   id: 0xF01 (unknown)
+01:49:02.608:  Checkpoint completed id: 0xF01 (unknown) result=0
+01:49:02.613:  Checkpoint started   id: 0xF02 (unknown)
+01:49:02.634:  Checkpoint completed id: 0xF02 (unknown) result=0
+01:49:02.638:  Checkpoint started   id: 0xF06 (unknown)
+01:49:02.643:  Checkpoint completed id: 0xF06 (unknown) result=0
+01:49:02.647:  Checkpoint started   id: 0xF03 (unknown)
+01:49:02.680:  Checkpoint completed id: 0xF03 (unknown) result=0
+01:49:02.684:  Checkpoint started   id: 0xF04 (unknown)
+01:49:02.694:  Checkpoint completed id: 0xF04 (unknown) result=0
+01:49:02.698:  Checkpoint started   id: 0xF09 (unknown)
+01:49:02.723:  Checkpoint completed id: 0xF09 (unknown) result=0
+01:49:02.727:  Checkpoint completed id: 0x64D (unknown) result=0
+01:49:02.731:  Checkpoint started   id: 0x664 (unknown)
+01:49:02.736:  Checkpoint completed id: 0x664 (unknown) result=0
+01:49:02.739:  Checkpoint started   id: 0x63B (unknown)
+01:49:02.744:  Checkpoint completed id: 0x63B (unknown) result=0
+01:49:02.748:  Checkpoint started   id: 0x639 (unknown)
+01:49:02.750:  Modifying Boot-args
+01:49:02.776:  Checkpoint completed id: 0x639 (unknown) result=0
+01:49:02.780:  Checkpoint started   id: 0x65E (unknown)
+01:49:02.785:  Checkpoint completed id: 0x65E (unknown) result=0
+01:49:02.789:  Checkpoint started   id: 0x668 (unknown)
+01:49:02.795:  Checkpoint started   id: 0x1501 (unknown)
+01:49:02.801:  Checkpoint completed id: 0x1501 (unknown) result=0
+01:49:02.805:  Checkpoint started   id: 0x1500 (unknown)
+01:49:02.811:  Checkpoint completed id: 0x1500 (unknown) result=0
+01:49:02.815:  Checkpoint completed id: 0x668 (unknown) result=0
+01:49:02.819:  Checkpoint started   id: 0x63D (unknown)
+01:49:02.823:  Checkpoint completed id: 0x63D (unknown) result=0
+01:49:02.837:  Checkpoint started   id: 0x63F (unknown)
+01:49:02.842:  Checkpoint completed id: 0x63F (unknown) result=0
+01:49:02.846:  Checkpoint started   id: 0x640 (unknown)
+01:49:02.895:  Checkpoint completed id: 0x640 (unknown) result=0
+01:49:02.899:  Checkpoint started   id: 0x669 (unknown)
+01:49:02.952:  Checkpoint completed id: 0x669 (unknown) result=0
+01:49:02.956:  Checkpoint started   id: 0x642 (unknown)
+01:49:02.958:  Unmounting Filesystem
+01:49:02.982:  Unmounting Filesystem
+01:49:03.032:  Unmounting Filesystem
+01:49:03.037:  Checkpoint completed id: 0x642 (unknown) result=0
+01:49:03.041:  Checkpoint started   id: 0x647 (unknown)
+01:49:03.045:  Checkpoint completed id: 0x647 (unknown) result=0
+01:49:03.049:  Checkpoint started   id: 0x648 (unknown)
+01:49:03.703:  Cleaning up...
